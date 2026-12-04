@@ -82,6 +82,11 @@ I aim to pair curiosity with disciplined engineering: understand the problem, te
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/Don-Sanvura/Ticketing_Management_System">HELPstack — IT Ticketing Management System</a></h3>
+      <p>A role-based IT service desk that connects employees, support agents, and administrators. It turns support requests into trackable workflows, with ticket conversations, smart prioritisation, SLA deadlines, escalation, and operational reporting.</p>
+      <p><strong>Focus:</strong> C# / ASP.NET Core 8, React, Vite, Entity Framework Core, SQLite / SQL Server, SignalR, REST APIs, and permission-code-based access control.</p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/Don-Sanvura/Campaign-Performance-Analysis">Campaign Performance Analysis</a></h3>
       <p>An Excel case study comparing campaign messages and channels to identify patterns in sales and new-customer conversion.</p>
       <p><strong>Focus:</strong> Excel, pivot tables, charts, and business insights.</p>
